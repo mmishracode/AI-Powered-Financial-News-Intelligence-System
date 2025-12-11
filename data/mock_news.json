@@ -1,0 +1,226 @@
+[
+    {
+        "id": "N1_source1",
+        "title": "HDFC Bank announces 15% dividend, board approves stock buyback",
+        "summary": "HDFC Bank has declared a 15% dividend for its shareholders. The board has also given approval for a significant stock buyback program to enhance shareholder value.",
+        "url": "https://example.com/hdfc-dividend",
+        "pub_date": "2025-12-08T09:00:00",
+        "source": "Financial Times"
+    },
+    {
+        "id": "N2_source1",
+        "title": "RBI increases repo rate by 25 basis points to combat inflation",
+        "summary": "The Reserve Bank of India has raised the repo rate by 25 bps. The central bank cited persistent inflation as the primary reason for this monetary tightening.",
+        "url": "https://example.com/rbi-rate-hike-1",
+        "pub_date": "2025-12-08T10:00:00",
+        "source": "Economic Times"
+    },
+    {
+        "id": "N2_source2",
+        "title": "Reserve Bank hikes interest rates by 0.25% in surprise move",
+        "summary": "In a move to control rising prices, the Reserve Bank has hiked interest rates by 0.25%. Analysts were surprised by the timing of the decision.",
+        "url": "https://example.com/rbi-rate-hike-2",
+        "pub_date": "2025-12-08T10:05:00",
+        "source": "Business Standard"
+    },
+    {
+        "id": "N2_source3",
+        "title": "Central bank raises policy rate 25bps, signals hawkish stance",
+        "summary": "The central bank has increased the policy rate by 25 basis points. The governor signalled a hawkish stance, indicating more hikes could follow if inflation remains high.",
+        "url": "https://example.com/rbi-rate-hike-3",
+        "pub_date": "2025-12-08T10:10:00",
+        "source": "Reuters"
+    },
+    {
+        "id": "N3_source1",
+        "title": "ICICI Bank opens 500 new branches across Tier-2 cities",
+        "summary": "ICICI Bank is aggressively expanding its footprint, opening 500 new branches in Tier-2 and Tier-3 cities to capture the growing semi-urban market.",
+        "url": "https://example.com/icici-expansion",
+        "pub_date": "2025-12-08T11:00:00",
+        "source": "Mint"
+    },
+    {
+        "id": "N4_source1",
+        "title": "Banking sector NPAs decline to 5-year low, credit growth at 16%",
+        "summary": "The banking sector is seeing a revival. Non-Performing Assets (NPAs) have hit a 5-year low, while credit growth has surged to 16% year-on-year.",
+        "url": "https://example.com/banking-sector-update",
+        "pub_date": "2025-12-08T12:00:00",
+        "source": "Bloomberg"
+    },
+    {
+        "id": "N5",
+        "title": "Tesla starts production of new affordable EV",
+        "summary": "Tesla has begun production of its long-awaited affordable electric vehicle model.",
+        "url": "https://example.com/tesla",
+        "pub_date": "2025-12-07T10:00:00",
+        "source": "TechCrunch"
+    },
+    {
+        "id": "N6",
+        "title": "Apple unveils new AI features for iPhone",
+        "summary": "Apple announced a suite of new AI-powered features for the iPhone operating system.",
+        "url": "https://example.com/apple",
+        "pub_date": "2025-12-07T11:00:00",
+        "source": "The Verge"
+    },
+    {
+        "id": "N7",
+        "title": "Google faces antitrust lawsuit over ad tech",
+        "summary": "Regulators have filed a new antitrust lawsuit against Google regarding its advertising technology practices.",
+        "url": "https://example.com/google",
+        "pub_date": "2025-12-07T12:00:00",
+        "source": "WSJ"
+    },
+    {
+        "id": "N8",
+        "title": "Amazon expands drone delivery to new cities",
+        "summary": "Amazon Prime Air is expanding its drone delivery service to five new major cities.",
+        "url": "https://example.com/amazon",
+        "pub_date": "2025-12-07T13:00:00",
+        "source": "CNBC"
+    },
+    {
+        "id": "N9",
+        "title": "Microsoft integrates Copilot into Windows 12",
+        "summary": "Microsoft's next OS update will feature deep integration of its Copilot AI assistant.",
+        "url": "https://example.com/msft",
+        "pub_date": "2025-12-07T14:00:00",
+        "source": "Windows Central"
+    },
+    {
+        "id": "N10",
+        "title": "Goldman Sachs predicts recession in 2026",
+        "summary": "Analysts at Goldman Sachs have issued a note predicting a potential mild recession in early 2026.",
+        "url": "https://example.com/gs",
+        "pub_date": "2025-12-07T15:00:00",
+        "source": "Bloomberg"
+    },
+    {
+        "id": "N11",
+        "title": "Oil prices surge amid geopolitical tensions",
+        "summary": "Crude oil prices jumped 5% today as tensions in the Middle East escalated.",
+        "url": "https://example.com/oil",
+        "pub_date": "2025-12-07T16:00:00",
+        "source": "OilPrice"
+    },
+    {
+        "id": "N12",
+        "title": "Bitcoin hits new all-time high of $150k",
+        "summary": "Cryptocurrency Bitcoin has surpassed the $150,000 mark for the first time.",
+        "url": "https://example.com/btc",
+        "pub_date": "2025-12-07T17:00:00",
+        "source": "CoinDesk"
+    },
+    {
+        "id": "N13",
+        "title": "Netflix cracks down on password sharing globally",
+        "summary": "Netflix has completed its global rollout of password sharing restrictions.",
+        "url": "https://example.com/nflx",
+        "pub_date": "2025-12-07T18:00:00",
+        "source": "Variety"
+    },
+    {
+        "id": "N14",
+        "title": "Meta launches VR headset with mixed reality",
+        "summary": "Meta Quest 4 features advanced mixed reality passthrough capabilities.",
+        "url": "https://example.com/meta",
+        "pub_date": "2025-12-07T19:00:00",
+        "source": "UploadVR"
+    },
+    {
+        "id": "N15",
+        "title": "Nvidia announces new AI superchip",
+        "summary": "Nvidia reveals the Blackwell B200 GPU for next-gen AI training.",
+        "url": "https://example.com/nvda",
+        "pub_date": "2025-12-07T20:00:00",
+        "source": "AnandTech"
+    },
+    {
+        "id": "N16",
+        "title": "Intel delays fab construction in Germany",
+        "summary": "Intel has paused its plans for a new semiconductor fab in Germany due to cost concerns.",
+        "url": "https://example.com/intc",
+        "pub_date": "2025-12-07T21:00:00",
+        "source": "Reuters"
+    },
+    {
+        "id": "N17",
+        "title": "AMD gains market share in server CPUs",
+        "summary": "AMD EPYC processors continue to take market share from Intel in the data center.",
+        "url": "https://example.com/amd",
+        "pub_date": "2025-12-07T22:00:00",
+        "source": "ServerHome"
+    },
+    {
+        "id": "N18",
+        "title": "Salesforce acquires new CRM startup",
+        "summary": "Salesforce has bought a boutique CRM AI startup to bolster its Einstein platform.",
+        "url": "https://example.com/crm",
+        "pub_date": "2025-12-07T23:00:00",
+        "source": "TechCrunch"
+    },
+    {
+        "id": "N19",
+        "title": "JPMorgan CEO warns of sticky inflation",
+        "summary": "Jamie Dimon says inflation might be harder to bring down than people think.",
+        "url": "https://example.com/jpm",
+        "pub_date": "2025-12-08T00:00:00",
+        "source": "CNBC"
+    },
+    {
+        "id": "N20",
+        "title": "SpaceX successfully launches Starship",
+        "summary": "The latest Starship test flight achieved orbit and landed successfully.",
+        "url": "https://example.com/spacex",
+        "pub_date": "2025-12-08T01:00:00",
+        "source": "SpaceNews"
+    },
+    {
+        "id": "N21",
+        "title": "Climate summit ends with new carbon deal",
+        "summary": "Global leaders agreed to a new framework for carbon pricing at COP30.",
+        "url": "https://example.com/climate",
+        "pub_date": "2025-12-08T02:00:00",
+        "source": "The Guardian"
+    },
+    {
+        "id": "N22",
+        "title": "US GDP grows 3% in Q3",
+        "summary": "The US economy expanded at a 3% annual rate in the third quarter.",
+        "url": "https://example.com/gdp",
+        "pub_date": "2025-12-08T03:00:00",
+        "source": "BEA"
+    },
+    {
+        "id": "N23",
+        "title": "Eurozone manufacturing PMI contracts",
+        "summary": "Manufacturing activity in the Eurozone fell further into contraction territory.",
+        "url": "https://example.com/pmi",
+        "pub_date": "2025-12-08T04:00:00",
+        "source": "Markit"
+    },
+    {
+        "id": "N24",
+        "title": "China announces new stimulus package",
+        "summary": "Beijing has unveiled a new fiscal stimulus plan to boost consumer spending.",
+        "url": "https://example.com/china",
+        "pub_date": "2025-12-08T05:00:00",
+        "source": "SCMP"
+    },
+    {
+        "id": "N25",
+        "title": "Disney+ subscribers hit new milestone",
+        "summary": "Disney's streaming service has surpassed 200 million subscribers.",
+        "url": "https://example.com/disney",
+        "pub_date": "2025-12-08T06:00:00",
+        "source": "Variety"
+    },
+    {
+        "id": "N26",
+        "title": "Ford recalls 100k trucks over brake issue",
+        "summary": "Ford Motor Co is recalling F-150 trucks to fix a potential brake failure issue.",
+        "url": "https://example.com/ford",
+        "pub_date": "2025-12-08T07:00:00",
+        "source": "Detroit News"
+    }
+]

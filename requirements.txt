@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+feedparser
+sentence-transformers
+spacy
+chromadb
+scikit-learn
+numpy
+requests
+pydantic
+langgraph
+langchain
